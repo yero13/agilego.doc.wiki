@@ -59,6 +59,13 @@ Agilego builds Gantt chart based on block/blocked by dependency links from Jira.
 ToDo
 
 ## Import
-. Please note:
+
+In order to import data from Jira it is required to [configure](https://github.com/yero13/agilego.be/tree/master/agilego/cfg)
+* sprint, project, Jira URL in env.json
+* databases in db.json
+and run 
+
+
+Please note:
 * sprint should be active and have start/end dates defined
 * it is configured to work with default Jira task types and statuses. If you have custom Jira configuration Agilego configuration should be changed correspondingly
