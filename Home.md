@@ -5,7 +5,7 @@ _Planning is endless process. Nevertheless planning efforts should be reasonable
 Currently Scrum is very popular methodology for software development even for complex cross-functional and big scale projects. Many IT companies and their customers prefers Scrum as due to frequent and quick delivery of functionality, so it allows to ensure the product corresponds to expectations, react on changes promptly, etc. However Scrum has some cons, e.g. its recommendations are 
 * delivering incremental **independent** snippets of the product
 * **full time** team member allocation on the project
-* team is **cross-functional** and everyone has sufficient knowledge about: QA, UX, integrations, etc
+* team is **cross-functional** and everyone has sufficient knowledge about QA, UX, integrations, all used technologies, etc
 
 There are discrepancies with all above listed theory and reality - dependencies between tasks, lack of resources with required expertise, etc. In result story points based capacity planning and burn-down charts are not effective as expected. How to fix this nonconformity? Some of possible options: 
 * dedicate more time to daily meetings or build enhanced reporting system in order to detect and fix capacity issues 
