@@ -48,13 +48,13 @@ Please note
 
 If you have custom Jira configuration Agilego configuration files [jira-sprint-backlog-request.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/jira/jira-sprint-backlog-request.json) and [scrum-import-transform.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/scrum/scrum-import-transform.json) should be changed correspondingly
 
-## Jira export
+### Jira export
 
 Currently Agilego exports resource allocation information <GROUP>_<ALLOCATION_DATE> in Jira custom field. Correspondingly, field Labels type should be configured in Jira and its id should be defined in /cfg/env.json 
 
 Then run export.py --login=<jira_login> --pswd=<jira_password>
 
-## API
+### API
 
 Run FLASK_APP=api.py flask run (Linux) or api.bat (Windows)
 
