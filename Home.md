@@ -20,6 +20,10 @@ Agilego is add-on to JIRA that provides the following functionality
 * Resource allocation sheet for current sprint
 * Validates sprint plan consistency
 * Illustrates sprint activities schedule on Gantt chart
-* Tracks progress against baseline
+* _**Tracks progress against baseline**_
 
- 
+# How does Agilego works?
+
+Agilego exports sprint, backlog, components and project employees data, transforms them and saves to MongoDB. Please note:
+* sprint should be active and have start/end dates defined
+* it is configured to work with default Jira task types and statuses. If you have custom Jira configuration Agilego configuration should be changed correspondingly 
