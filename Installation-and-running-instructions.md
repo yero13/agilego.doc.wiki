@@ -58,4 +58,15 @@ Then run export.py --login=<jira_login> --pswd=<jira_password>
 
 Run FLASK_APP=api.py flask run (Linux) or api.bat (Windows)
 
+# Frontend
 
+Node.js should be installed prior to Agilego backend installation
+
+## Installation
+
+* git clone https://github.com/yero13/agilego.fe
+* npm install
+
+## Configuration
+
+Please set backend URL in [rest.client.ts](https://github.com/yero13/agilego.fe/blob/master/src/app/service/rest.client.ts)
