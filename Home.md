@@ -52,6 +52,8 @@ corresponding message will be shown. Validation checks can be configured and/or 
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/gantt.jpg)
 
+Agilego builds Gantt chart based on block/blocked by dependency links from Jira. Task duration is calculated on resource allocations data or estimate/due data data from Jira. Also chart shows external dependencies - blockers and blocked tasks out of sprint scope.
+
 ## Import
 . Please note:
 * sprint should be active and have start/end dates defined
