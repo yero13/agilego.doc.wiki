@@ -5,14 +5,14 @@ _Planning is endless process. Nevertheless planning efforts should be reasonable
 Currently Scrum is very popular methodology for software development even for complex cross-functional and big scale projects. Many IT companies and their customers prefers Scrum as due to frequent and quick delivery of functionality, so it allows to ensure the product corresponds to expectations, react on changes promptly, etc. However Scrum has some cons, e.g. its recommendations are 
 * delivering incremental **independent** snippets of the product
 * **full time** team member allocation on the project
-* team is **cross-functional** and everyone has sufficient knowledge about QA, UX, integrations, all used technologies, etc
+* team is **cross-functional** and everyone has sufficient knowledge about QA, UX, integrations and all used technologies
 
 There are discrepancies with all above listed theory and reality - dependencies between tasks, lack of resources with required expertise, etc. In result story points based capacity planning and burn-down charts are not effective as expected. How to fix this nonconformity? Some of possible options: 
-* dedicate more time to daily meetings or build enhanced reporting system in order to detect and fix capacity issues 
+* dedicate more time to daily meetings or build enhanced reporting system in order to detect and fix resource capacity and lack of expertise issues 
 * try to grow cross-functional developers with BA/QA/SME/etc expertise. 
 Both try to change reality to conform Scrum principles.       
 
-Another possible option - combine Scrum and Waterfall practices. Such approach allows to ensure frequent deliverables and gives additional transparency from waterfall tools like resource sheet, Gantt chart, critical path, etc. 
+Another possible option - combine Scrum and Waterfall practices. Such approach allows to ensure frequent deliveries and gives additional transparency from waterfall tools like resource sheet, Gantt chart, critical path, etc. 
 
 ## What is Agilego?
 
@@ -24,18 +24,19 @@ Agilego is add-on to JIRA that provides the following functionality
 
 # How does Agilego works?
 
-Agilego exports sprint, backlog, components and project employees data, transforms them and saves to MongoDB. Please note:
-* sprint should be active and have start/end dates defined
-* it is configured to work with default Jira task types and statuses. If you have custom Jira configuration Agilego configuration should be changed correspondingly
-
-Once data is exported you can configure team and allocate resources to task
+Agilego exports sprint, backlog, components and project employees data, transforms them and saves to MongoDB. Once data is exported you can configure team and allocate resources to task.
 
 ## Team management
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/team.jpg)
 
-You need to create a group and associate it with one or more components. Association with components means the group members have corresponding expertise. After that please assign employees to group and define number of hours per sprint that employee can dedicate to group planned tasks. Please note according to agile practices it is not recommended to plan tasks on 8 hours per day basis - it is better to keep some contingency for unplanned activities. The group's capacity is calculated as sum of its members capacity.
+You need to create a group and associate it with one or more components. Association with components means the group members have corresponding expertise. After that please assign employees to group and define number of hours per sprint that employee can dedicate to group planned tasks. Please note according to agile practices it is not recommended to plan tasks on 8 hours per day basis - it is better to keep some contingency for unplanned activities. The group's capacity is calculated as sum of individuals capacity.
 
 ## Resources allocation
 
 ## Gantt chart
+
+## Import
+. Please note:
+* sprint should be active and have start/end dates defined
+* it is configured to work with default Jira task types and statuses. If you have custom Jira configuration Agilego configuration should be changed correspondingly
