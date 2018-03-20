@@ -32,6 +32,8 @@ Once data is exported you can configure team and allocate resources to task
 
 ## Team management
 
+![](https://raw.githubusercontent.com/yero13/agilego.doc/master/team.jpg)
+
 ## Resources allocation
 
 ## Gantt chart
