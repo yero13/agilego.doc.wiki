@@ -31,8 +31,8 @@ pip install agilego
 ## Configuration
 
 You need to [configure](https://github.com/yero13/agilego.be/tree/master/agilego/cfg)
-* sprint id, project, Jira URL in env.json for PROD environment
-* databases in db.json and run - set host:port, user/password for 'jira-import', 'scrum-transform', 'scrum-api', 'jira-export' databases
+* sprint id, project, Jira URL in /cfg/env.json for PROD environment
+* databases in /cfg/db.json and run - set host:port, user/password for 'jira-import', 'scrum-transform', 'scrum-api', 'jira-export' databases
 
 ## Running
 
@@ -44,4 +44,10 @@ Run
  
 Please note
 * sprint should be active and have start/end dates defined
-* it is configured to work with default Jira task types and statuses. If you have custom Jira configuration Agilego configuration files [jira-sprint-backlog-request.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/jira/jira-sprint-backlog-request.json) and [scrum-import-transform.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/scrum/scrum-import-transform.json) should be changed correspondingly
+* it is configured to work with default Jira task types and statuses. 
+
+If you have custom Jira configuration Agilego configuration files [jira-sprint-backlog-request.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/jira/jira-sprint-backlog-request.json) and [scrum-import-transform.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/scrum/scrum-import-transform.json) should be changed correspondingly
+
+## Jira export
+
+Currently Agilego exports resource allocation information <GROUP>_<ALLOCATION_DATE> in Jira custom field. Correspondingly, field Labels type should be configured in Jira and its id should be defined in /cfg/env.json Then run export.py --login=<jira_login> --pswd=<jira_password>
