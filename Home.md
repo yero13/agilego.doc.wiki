@@ -39,6 +39,15 @@ Agilego provides functionality similar to MS Project resource sheet. You can all
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/resalloc.jpg) 
 
+If resource allocation violates some validation rules, e.g.
+* employee or group sprint capacity exceed
+* schedule conflict with dependencies
+* due date passed
+* group has no required expertise 
+* task allocated hours exceeded original estimate
+
+corresponding message will be shown. Validation checks can be configured and/or extended
+
 ## Gantt chart
 
 ## Import
