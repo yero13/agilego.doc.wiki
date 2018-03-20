@@ -8,7 +8,7 @@ Currently Scrum is very popular methodology for software development even for co
 * team is **cross-functional** and everyone has sufficient knowledge about QA, UX, integrations and all used technologies
 
 There are discrepancies with all above listed theory and reality - dependencies between tasks, lack of resources with required expertise, etc. In result story points based capacity planning and burn-down charts are not effective as expected. How to fix this nonconformity? Some of possible options: 
-* dedicate more time to daily meetings or build enhanced reporting system in order to detect and fix issues with capacity, lack of expertise or disregarded dependencies 
+* dedicate more time to daily meetings or build enhanced reporting system in order to detect and fix issues with capacity, expertise bottlenecks or disregarded dependencies 
 * try to grow cross-functional developers with BA/QA/SME/etc expertise.
 Both try to change reality to conform Scrum principles.       
 
@@ -34,6 +34,10 @@ You need to create a group and associate it with one or more components. Associa
 
 ## Resources allocation
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/allocsheet.jpg)
+
+Agilego provides functionality similar to MS Project resource sheet. You can allocate resource to task dropping task from backlog into corresponding cell in the grid timeline/resource.
+
+![](https://raw.githubusercontent.com/yero13/agilego.doc/master/resalloc.jpg) 
 
 ## Gantt chart
 
