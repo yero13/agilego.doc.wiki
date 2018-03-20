@@ -34,6 +34,8 @@ Once data is exported you can configure team and allocate resources to task
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/team.jpg)
 
+You need to create a group and associate it with one or more components. Association with components means the group members have corresponding expertise. After that please assign employees to group and define number of hours per sprint that employee can dedicate to group planned task. Please note according to agile practices it is not recommended to plan tasks on 8 hours per day basis - it is better to keep some contingency for unplanned activities. 
+
 ## Resources allocation
 
 ## Gantt chart
