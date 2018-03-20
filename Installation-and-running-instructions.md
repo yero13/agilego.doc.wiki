@@ -31,7 +31,7 @@ pip install agilego
 ## Configuration
 
 You need to [configure](https://github.com/yero13/agilego.be/tree/master/agilego/cfg)
-* sprint, project, Jira URL in env.json
+* sprint id, project, Jira URL in env.json
 * databases in db.json and run - set host:port, user/password for 'jira-import', 'scrum-transform', 'scrum-api', 'jira-export' databases
 
 ## Running
