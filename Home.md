@@ -46,9 +46,11 @@ If resource allocation violates some validation rules, e.g.
 * group has no required expertise 
 * task allocated hours exceeded original estimate
 
-corresponding message will be shown. Validation checks can be configured and/or extended
+corresponding message will be shown. Validation checks can be configured and/or extended.
 
 ## Gantt chart
+
+![](https://raw.githubusercontent.com/yero13/agilego.doc/master/gantt.jpg)
 
 ## Import
 . Please note:
