@@ -1,4 +1,4 @@
-`_Planning is endless process. Nevertheless planning efforts should be reasonable._`
+_Planning is endless process. Nevertheless planning efforts should be reasonable._
 
 # Overview
 
