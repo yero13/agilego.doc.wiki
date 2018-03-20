@@ -46,7 +46,7 @@ If resource allocation violates some validation rules, e.g.
 * group has no required expertise 
 * task allocated hours exceeded original estimate
 
-corresponding message will be shown. Validation checks can be configured and/or extended.
+corresponding message will be shown. Validation checks can be configured and/or extended please refer to [na3x](https://github.com/yero13/na3x/wiki).
 
 ## Gantt chart
 
