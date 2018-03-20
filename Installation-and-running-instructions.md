@@ -7,14 +7,22 @@ MongoDB (3.4) and Python (3.6.x) should be installed prior to Agilego backend in
 Run mongo and create agilego user
 
 >    mongo --port 27017
+
 >    use admin
+
 >    db.createUser(
->{
->     user: "agilego",
->     pwd: "1",
->     roles: [ { role: "root", db: "admin" } ]
->}
->)
+
+>    {
+
+>         user: "agilego",
+
+>         pwd: "1",
+
+>         roles: [ { role: "root", db: "admin" } ]
+
+>    }
+
+>    )
 
 ## Installation
 
