@@ -13,3 +13,13 @@ In reality, there are discrepancies with all above listed statements and common 
 Both try to change reality to conform Scrum principles.       
 
 Another possible option - combine Scrum and Waterfall practices. Such approach allows to ensure frequent deliverables and gives additional transparency from waterfall tools like resource sheet, Gantt chart, critical path, etc. 
+
+## What is Agilego?
+
+Agilego is add-on to JIRA that provides the following functionality
+* Resource allocation sheet for current sprint
+* Validates sprint plan consistency
+* Illustrates sprint activities schedule on Gantt chart
+* Tracks progress against baseline
+
+ 
