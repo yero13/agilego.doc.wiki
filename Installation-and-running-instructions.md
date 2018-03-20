@@ -38,3 +38,7 @@ You need to [configure](https://github.com/yero13/agilego.be/tree/master/agilego
 
 ### Scope import
 
+Run 
+* import_scope.py --login=<jira_login> --pswd=<jira_password>
+* transform_scope.py
+ 
