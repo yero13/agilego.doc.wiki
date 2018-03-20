@@ -7,4 +7,7 @@ Currently Scrum is very popular methodology for software development even for co
 * **full time** team member allocation on the project
 * team is **cross-functional** and everyone has sufficient knowledge about: QA, UX, integrations, etc
 
-In reality, there are discrepancies with all above listed statements and common used practices, e.g. story points based capacity planning and burn-down charts are not effective.    
+In reality, there are discrepancies with all above listed statements and common used practices, e.g. story points based capacity planning and burn-down charts are not effective. How to fix this nonconformity? Some teams 
+* dedicate more time to daily meetings or build enhanced reporting system in order to detect and fix capacity issues 
+* try to grow cross-functional developers with BA/QA expertise. 
+Both try to change reality to conform Scrum principles.       
