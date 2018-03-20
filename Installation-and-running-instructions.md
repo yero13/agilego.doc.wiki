@@ -50,4 +50,6 @@ If you have custom Jira configuration Agilego configuration files [jira-sprint-b
 
 ## Jira export
 
-Currently Agilego exports resource allocation information <GROUP>_<ALLOCATION_DATE> in Jira custom field. Correspondingly, field Labels type should be configured in Jira and its id should be defined in /cfg/env.json Then run export.py --login=<jira_login> --pswd=<jira_password>
+Currently Agilego exports resource allocation information <GROUP>_<ALLOCATION_DATE> in Jira custom field. Correspondingly, field Labels type should be configured in Jira and its id should be defined in /cfg/env.json 
+
+Then run export.py --login=<jira_login> --pswd=<jira_password>
