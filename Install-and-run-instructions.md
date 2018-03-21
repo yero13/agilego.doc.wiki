@@ -44,6 +44,7 @@ Run
  
 Please note
 * sprint should be active and have start/end dates defined
+* Jira issues time tracking should be enabled 
 * it is configured to work with default Jira task types and statuses. 
 
 If you have custom Jira configuration Agilego configuration files [jira-sprint-backlog-request.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/jira/jira-sprint-backlog-request.json) and [scrum-import-transform.json](https://github.com/yero13/agilego.be/blob/master/agilego/cfg/scrum/scrum-import-transform.json) should be changed correspondingly
