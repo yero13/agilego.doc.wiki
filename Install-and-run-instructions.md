@@ -69,7 +69,7 @@ Node.js should be installed prior to Agilego backend installation
 
 ## Configuration
 
-Please set backend URL in [environment.ts](https://github.com/yero13/agilego.fe/blob/master/src/environments/environment.ts)
+Please set backend apiUrl in [environment.ts](https://github.com/yero13/agilego.fe/blob/master/src/environments/environment.ts)
 
 ## Running
 
