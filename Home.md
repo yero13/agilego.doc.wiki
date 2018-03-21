@@ -35,7 +35,7 @@ You need to create a group and associate it with one or more components. Associa
 ## Resources allocation
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/allocsheet.jpg)
 
-Agilego provides functionality similar to MS Project resource sheet. You can allocate resource to task dropping task from backlog into corresponding cell in the grid timeline/resource.
+Agilego provides functionality similar to MS Project Resource Usage View. You can allocate resource to task dropping task from backlog into corresponding cell in the grid timeline/resource.
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/resalloc.jpg) 
 
