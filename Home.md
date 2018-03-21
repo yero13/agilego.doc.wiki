@@ -1,6 +1,14 @@
 _Planning is endless process. Nevertheless planning efforts should be reasonable._
 
-# Overview
+# What is Agilego?
+
+Agilego is add-on to JIRA that provides the following functionality
+* Resource allocation sheet for certain sprint
+* Validates sprint plan consistency
+* Illustrates sprint activities schedule on Gantt chart
+* _**Tracks progress against baseline**_
+
+# Why is it needed?
 
 Currently Scrum is very popular methodology for software development even for complex cross-functional and big scale projects. Many IT companies and their customers prefers Scrum as due to frequent and quick delivery of functionality, so it allows to ensure the product corresponds to expectations, react on changes promptly, etc. However Scrum has some cons, e.g. its recommendations are 
 * delivering incremental **independent** snippets of the product
@@ -14,18 +22,12 @@ Both try to change reality to conform Scrum principles.
 
 Another possible option - combine Scrum and Waterfall practices. Such approach allows to ensure frequent deliveries and gives additional transparency from waterfall tools like resource sheet, Gantt chart, critical path, etc. 
 
-## What is Agilego?
-
-Agilego is add-on to JIRA that provides the following functionality
-* Resource allocation sheet for current sprint
-* Validates sprint plan consistency
-* Illustrates sprint activities schedule on Gantt chart
-* _**Tracks progress against baseline**_
-
 # How does Agilego works?
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/flow.jpg)
 Agilego exports sprint, backlog, components and project employees data, transforms them and saves to MongoDB. Once data is exported you can configure team and allocate resources to sprint backlog tasks.
+
+
 
 ## Team management
 
