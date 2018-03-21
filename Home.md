@@ -24,6 +24,7 @@ Agilego is add-on to JIRA that provides the following functionality
 
 # How does Agilego works?
 
+![](https://raw.githubusercontent.com/yero13/agilego.doc/master/flow.jpg)
 Agilego exports sprint, backlog, components and project employees data, transforms them and saves to MongoDB. Once data is exported you can configure team and allocate resources to sprint backlog tasks.
 
 ## Team management
