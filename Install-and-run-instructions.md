@@ -39,9 +39,11 @@ You need to [configure](https://github.com/yero13/agilego.be/tree/master/agilego
 ### Scope import
 
 Run 
-* import_scope.py --login=<jira_login> --pswd=<jira_password>
-* transform_scope.py
+* import_scope.py --login=<jira_login> --pswd=<jira_password> --target=scope
+* transform.py --target=scope
  
+Target is _scope_ or _actual_ for scope and actual status import correspondingly.
+
 Please note
 * sprint should be active and have start/end dates defined
 * Jira issues time tracking should be enabled 
@@ -53,7 +55,7 @@ If you have custom Jira configuration Agilego configuration files [jira-sprint-b
 
 Currently Agilego exports resource allocation information <GROUP>_<ALLOCATION_DATE> in Jira custom field. Correspondingly, field Labels type should be configured in Jira and its id should be defined in /cfg/env.json 
 
-Then run export.py --login=<jira_login> --pswd=<jira_password>
+Then run export.py --login=<jira_login> --pswd=<jira_password> 
 
 ### API
 
