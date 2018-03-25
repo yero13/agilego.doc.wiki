@@ -22,7 +22,7 @@ Both try to change reality to conform Scrum principles.
 
 Another possible option - combine Scrum and Waterfall practices. Such approach allows to ensure frequent deliveries and gives additional transparency from waterfall tools like resource sheet, Gantt chart, critical path, etc. 
 
-# How does Agilego works?
+# How does Agilego work?
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/flow.jpg)
 Agilego exports sprint, backlog, components and project employees data, transforms them and saves to MongoDB. Once data is exported you can configure team and allocate resources to sprint backlog tasks.
