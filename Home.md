@@ -65,3 +65,9 @@ Agilego builds plan vs actual report that shows
 * scope changes
 * baseline variance: planned start/end date vs actual status, assignee, hours 
 
+# Future plans
+
+* UI improvments
+* Intelligent plan vs actual analysis, scheduling recommendations
+* Automate deployment, improve testing
+* Ability to work with several sprints simultaneously  
