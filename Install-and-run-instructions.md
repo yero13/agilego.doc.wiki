@@ -67,7 +67,7 @@ Node.js should be installed prior to Agilego backend installation
 
 ## Installation
 
-* git clone -b 0.2.0 https://github.com/yero13/agilego.fe (or another stable branch)
+* git clone -b 0.2.0 https://github.com/yero13/agilego.fe 
 * npm install
 
 ## Configuration
