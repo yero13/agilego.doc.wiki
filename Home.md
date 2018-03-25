@@ -10,7 +10,7 @@ Agilego is add-on to Jira that provides the following functionality
 
 # Why is it needed?
 
-Currently Scrum is very popular methodology for software development even for complex cross-functional and big scale projects. Many IT companies and their customers prefers Scrum as due to frequent and quick delivery of functionality, so it allows to ensure the product corresponds to expectations, react on changes promptly, etc. However Scrum has some cons, e.g. its recommendations are 
+Currently Scrum is very popular methodology for software development even for complex cross-functional and big scale projects. Lot of IT companies and their customers prefers Scrum as due to frequent and quick delivery of functionality, so it allows to ensure the product corresponds to expectations, react on changes promptly, etc. However Scrum has some cons, e.g. its recommendations are 
 * delivering incremental **independent** snippets of the product
 * **full time** team member allocation on the project
 * team is **cross-functional** and everyone has sufficient knowledge about QA, UX, integrations and all used technologies
