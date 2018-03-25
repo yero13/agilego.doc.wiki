@@ -2,7 +2,7 @@ _Planning is endless process. Nevertheless planning efforts should be reasonable
 
 # What is Agilego?
 
-Agilego is add-on to JIRA that provides the following functionality
+Agilego is add-on to Jira that provides the following functionality
 * Resource allocation sheet for certain sprint
 * Validates sprint plan consistency
 * Illustrates sprint activities schedule on Gantt chart
