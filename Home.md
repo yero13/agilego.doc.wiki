@@ -69,5 +69,5 @@ Agilego builds plan vs actual report that shows
 
 * UI improvments
 * Intelligent plan vs actual analysis, scheduling recommendations
-* Automate deployment, improve testing
+* Automate deployment, improve testing and performance
 * Ability to work with several sprints simultaneously  
