@@ -6,7 +6,7 @@ Agilego is add-on to JIRA that provides the following functionality
 * Resource allocation sheet for certain sprint
 * Validates sprint plan consistency
 * Illustrates sprint activities schedule on Gantt chart
-* _**Tracks progress against baseline**_
+* Tracks progress against baseline
 
 # Why is it needed?
 
@@ -57,7 +57,9 @@ corresponding message will be shown. Validation checks can be configured and/or 
 
 Agilego builds Gantt chart based on block/blocked by dependency links from Jira. Task duration is calculated on resource allocations data or estimate/due data data from Jira. Also chart shows external dependencies - blockers and blocked tasks out of sprint scope.
 
-## Progress against baseline
+## Plan vs Actual
+
+![](https://raw.githubusercontent.com/yero13/agilego.doc/master/diff.jpg)
 
 ToDo
 
