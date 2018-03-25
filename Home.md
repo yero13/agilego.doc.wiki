@@ -61,5 +61,7 @@ Agilego builds Gantt chart based on block/blocked by dependency links from Jira.
 
 ![](https://raw.githubusercontent.com/yero13/agilego.doc/master/diff.jpg)
 
-ToDo
+Agilego builds plan vs actual report that shows
+* scope changes
+* baseline variance: planned start/end date vs actual status, assignee, hours 
 
